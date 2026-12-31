@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 460" width="960" height="460">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e293b" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#769656" />
+      <stop offset="100%" stop-color="#a3be8c" />
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="460" rx="18" fill="url(#bg)" />
+
+  
+  <g transform="translate(52, 46)">
+    <rect x="-8" y="-8" width="384" height="384" rx="12" fill="#111827" stroke="#334155" stroke-width="2" />
+    
+    <g id="squares">
+      <rect x="0" y="0" width="46" height="46" fill="#e8e0d5" /><rect x="46" y="0" width="46" height="46" fill="#769656" /><rect x="92" y="0" width="46" height="46" fill="#e8e0d5" /><rect x="138" y="0" width="46" height="46" fill="#769656" /><rect x="184" y="0" width="46" height="46" fill="#e8e0d5" /><rect x="230" y="0" width="46" height="46" fill="#769656" /><rect x="276" y="0" width="46" height="46" fill="#e8e0d5" /><rect x="322" y="0" width="46" height="46" fill="#769656" />
+      <rect x="0" y="46" width="46" height="46" fill="#769656" /><rect x="46" y="46" width="46" height="46" fill="#e8e0d5" /><rect x="92" y="46" width="46" height="46" fill="#769656" /><rect x="138" y="46" width="46" height="46" fill="#e8e0d5" /><rect x="184" y="46" width="46" height="46" fill="#769656" /><rect x="230" y="46" width="46" height="46" fill="#e8e0d5" /><rect x="276" y="46" width="46" height="46" fill="#769656" /><rect x="322" y="46" width="46" height="46" fill="#e8e0d5" />
+      <rect x="0" y="92" width="46" height="46" fill="#e8e0d5" /><rect x="46" y="92" width="46" height="46" fill="#769656" /><rect x="92" y="92" width="46" height="46" fill="#e8e0d5" /><rect x="138" y="92" width="46" height="46" fill="#769656" /><rect x="184" y="92" width="46" height="46" fill="#e8e0d5" /><rect x="230" y="92" width="46" height="46" fill="#769656" /><rect x="276" y="92" width="46" height="46" fill="#e8e0d5" /><rect x="322" y="92" width="46" height="46" fill="#769656" />
+      <rect x="0" y="138" width="46" height="46" fill="#769656" /><rect x="46" y="138" width="46" height="46" fill="#e8e0d5" /><rect x="92" y="138" width="46" height="46" fill="#769656" /><rect x="138" y="138" width="46" height="46" fill="#e8e0d5" /><rect x="184" y="138" width="46" height="46" fill="#769656" /><rect x="230" y="138" width="46" height="46" fill="#e8e0d5" /><rect x="276" y="138" width="46" height="46" fill="#769656" /><rect x="322" y="138" width="46" height="46" fill="#e8e0d5" />
+      <rect x="0" y="184" width="46" height="46" fill="#e8e0d5" /><rect x="46" y="184" width="46" height="46" fill="#769656" /><rect x="92" y="184" width="46" height="46" fill="#e8e0d5" /><rect x="138" y="184" width="46" height="46" fill="#769656" /><rect x="184" y="184" width="46" height="46" fill="#e8e0d5" /><rect x="230" y="184" width="46" height="46" fill="#769656" /><rect x="276" y="184" width="46" height="46" fill="#e8e0d5" /><rect x="322" y="184" width="46" height="46" fill="#769656" />
+      <rect x="0" y="230" width="46" height="46" fill="#769656" /><rect x="46" y="230" width="46" height="46" fill="#e8e0d5" /><rect x="92" y="230" width="46" height="46" fill="#769656" /><rect x="138" y="230" width="46" height="46" fill="#e8e0d5" /><rect x="184" y="230" width="46" height="46" fill="#769656" /><rect x="230" y="230" width="46" height="46" fill="#e8e0d5" /><rect x="276" y="230" width="46" height="46" fill="#769656" /><rect x="322" y="230" width="46" height="46" fill="#e8e0d5" />
+      <rect x="0" y="276" width="46" height="46" fill="#e8e0d5" /><rect x="46" y="276" width="46" height="46" fill="#769656" /><rect x="92" y="276" width="46" height="46" fill="#e8e0d5" /><rect x="138" y="276" width="46" height="46" fill="#769656" /><rect x="184" y="276" width="46" height="46" fill="#e8e0d5" /><rect x="230" y="276" width="46" height="46" fill="#769656" /><rect x="276" y="276" width="46" height="46" fill="#e8e0d5" /><rect x="322" y="276" width="46" height="46" fill="#769656" />
+      <rect x="0" y="322" width="46" height="46" fill="#769656" /><rect x="46" y="322" width="46" height="46" fill="#e8e0d5" /><rect x="92" y="322" width="46" height="46" fill="#769656" /><rect x="138" y="322" width="46" height="46" fill="#e8e0d5" /><rect x="184" y="322" width="46" height="46" fill="#769656" /><rect x="230" y="322" width="46" height="46" fill="#e8e0d5" /><rect x="276" y="322" width="46" height="46" fill="#769656" /><rect x="322" y="322" width="46" height="46" fill="#e8e0d5" />
+    </g>
+
+    
+    <rect x="184" y="184" width="46" height="46" fill="#f7ec59" opacity="0.55" />
+
+    
+    <g font-family="Segoe UI Symbol, Apple Color Emoji, sans-serif" font-size="33" text-anchor="middle" dominant-baseline="central">
+      <text x="23" y="24" fill="#111827">♜</text><text x="69" y="24" fill="#111827">♞</text><text x="115" y="24" fill="#111827">♝</text><text x="161" y="24" fill="#111827">♛</text><text x="207" y="24" fill="#111827">♚</text><text x="253" y="24" fill="#111827">♝</text><text x="299" y="24" fill="#111827">♞</text><text x="345" y="24" fill="#111827">♜</text>
+      <text x="23" y="70" fill="#111827">♟</text><text x="69" y="70" fill="#111827">♟</text><text x="115" y="70" fill="#111827">♟</text><text x="161" y="70" fill="#111827">♟</text><text x="207" y="70" fill="#111827">♟</text><text x="253" y="70" fill="#111827">♟</text><text x="299" y="70" fill="#111827">♟</text><text x="345" y="70" fill="#111827">♟</text>
+
+      <text x="207" y="208" fill="#ffffff" stroke="#111827" stroke-width="1">♘</text>
+
+      <text x="23" y="300" fill="#ffffff" stroke="#111827" stroke-width="1">♙</text><text x="69" y="300" fill="#ffffff" stroke="#111827" stroke-width="1">♙</text><text x="115" y="300" fill="#ffffff" stroke="#111827" stroke-width="1">♙</text><text x="161" y="300" fill="#ffffff" stroke="#111827" stroke-width="1">♙</text><text x="253" y="300" fill="#ffffff" stroke="#111827" stroke-width="1">♙</text><text x="299" y="300" fill="#ffffff" stroke="#111827" stroke-width="1">♙</text><text x="345" y="300" fill="#ffffff" stroke="#111827" stroke-width="1">♙</text>
+      <text x="23" y="346" fill="#ffffff" stroke="#111827" stroke-width="1">♖</text><text x="69" y="346" fill="#ffffff" stroke="#111827" stroke-width="1">♘</text><text x="115" y="346" fill="#ffffff" stroke="#111827" stroke-width="1">♗</text><text x="161" y="346" fill="#ffffff" stroke="#111827" stroke-width="1">♕</text><text x="207" y="346" fill="#ffffff" stroke="#111827" stroke-width="1">♔</text><text x="253" y="346" fill="#ffffff" stroke="#111827" stroke-width="1">♗</text><text x="299" y="346" fill="#ffffff" stroke="#111827" stroke-width="1">♖</text>
+    </g>
+  </g>
+
+  
+  <g transform="translate(470, 72)" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+    <rect x="0" y="0" width="150" height="30" rx="15" fill="#14532d" />
+    <text x="75" y="20" font-size="13" font-weight="700" fill="#86efac" text-anchor="middle">LIVE ON GITHUB PAGES</text>
+
+    <text x="0" y="86" font-size="42" font-weight="800">Chess Game</text>
+    <text x="0" y="128" font-size="19" fill="#cbd5e1">Interactive 8x8 browser chess board</text>
+    <text x="0" y="156" font-size="19" fill="#cbd5e1">with turn tracking and reset control.</text>
+
+    <line x1="0" y1="190" x2="420" y2="190" stroke="#334155" stroke-width="1.5" />
+
+    <g transform="translate(0, 222)" font-size="15" fill="#e2e8f0">
+      <circle cx="8" cy="0" r="5" fill="url(#accent)" />
+      <text x="24" y="5">HTML5 + CSS3 Grid Board</text>
+
+      <circle cx="8" cy="36" r="5" fill="url(#accent)" />
+      <text x="24" y="41">Vanilla JavaScript Turn &amp; Selection State</text>
+
+      <circle cx="8" cy="72" r="5" fill="url(#accent)" />
+      <text x="24" y="77">Zero-Build Deployment via GitHub Pages</text>
+    </g>
+  </g>
+</svg>
