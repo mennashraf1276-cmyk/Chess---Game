@@ -16,7 +16,11 @@ An interactive 8x8 browser-based chess board built with **HTML5**, **CSS3**, and
 [Play Live Demo](https://mennashraf1276-cmyk.github.io/Chess---Game/) · [Project Structure](#project-structure) · [Run Locally](#run-locally) · [Roadmap](#roadmap)
 
 </div>
+## Run Locally
 
+```bash
+git clone [https://github.com/mennashraf1276-cmyk/Chess---Game.git](https://github.com/mennashraf1276-cmyk/Chess---Game.git)
+cd Chess---Game
 ---
 
 ## Overview
